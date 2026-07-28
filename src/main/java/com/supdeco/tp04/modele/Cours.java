@@ -8,13 +8,9 @@ public class Cours {
     private int credits;
     private String enseignant;
 
-    public Cours(int id, String code, String intitule, int credits, String enseignant) {
-        this.id = id;
-        this.code = code;
-        this.intitule = intitule;
-        this.credits = credits;
-        this.enseignant = enseignant;
+    public Cours() {
     }
+
 
     public int getId() {
         return id;
